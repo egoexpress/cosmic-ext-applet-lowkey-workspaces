@@ -390,7 +390,7 @@ impl cosmic::Application for LowkeyWorkspacesApplet {
                     .filter(|icon| !icon.is_empty())
                     .unwrap_or(&w.name)
             };
-            let content = self.core.applet.text(label).font(cosmic::font::bold());
+            let content = self.core.applet.text(label);
 
             let (width, height) = if self.core.applet.is_horizontal() {
                 (suggested_total as f32, suggested_window_size.1.get() as f32)
